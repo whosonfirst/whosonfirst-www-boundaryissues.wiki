@@ -51,7 +51,7 @@ The next steps are to update the ES schema and then reindex. Each reindex takes 
 cd /usr/local/mapzen/
 git clone https://github.com/whosonfirst/es-whosonfirst-schema.git
 cd es-whosonfirst-schema/
-./bin/reload-schema.sh
+./bin/reload-schema.sh boundaryissues
 cd /usr/local/mapzen/whosonfirst-www-boundaryissues/
 ./ubuntu/setup-elasticsearch-index.sh
 ```
