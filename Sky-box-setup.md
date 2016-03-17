@@ -11,6 +11,9 @@ git remote set-url origin https://github.com/whosonfirst/whosonfirst-www-boundar
 git pull origin flamework
 cd /usr/local/mapzen/
 git clone https://github.com/whosonfirst-data/whosonfirst-data-venue-us-new-york.git
+sudo chgrp -R www-data ./whosonfirst-data-venue-us-new-york/
+sudo chmod g+s ./whosonfirst-data-venue-us-new-york/
+sudo chmod g+w ./whosonfirst-data-venue-us-new-york/
 cd /usr/local/mapzen/whosonfirst-www-boundaryissues/
 ln -s /usr/local/mapzen/whosonfirst-data-venue-us-new-york data
 emacs www/include/secrets.php
