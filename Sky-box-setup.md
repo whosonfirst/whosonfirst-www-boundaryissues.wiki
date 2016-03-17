@@ -40,12 +40,7 @@ sudo python setup.py install
 
 Not sure why, but the install script threw [an error](https://gist.github.com/dphiffer/88894dba90d2732984e9) at the very end, but things seem to work so... I guess we can just move along?
 
-```
-cd /usr/local/mapzen/whosonfirst-www-boundaryissues/
-./ubuntu/setup-elasticsearch-index.sh
-```
-
-The next steps are to update the ES schema and then reindex. Each reindex takes a while, so I'd be curious to know if we can avoid the double-indexing.
+The next steps are to update the ES schema and then index the documents.
 
 ```
 cd /usr/local/mapzen/
@@ -55,3 +50,13 @@ cd es-whosonfirst-schema/
 cd /usr/local/mapzen/whosonfirst-www-boundaryissues/
 ./ubuntu/setup-elasticsearch-index.sh
 ```
+
+Next up: `mapzen.whosonfirst.pip.utils`
+
+```
+cd /usr/local/mapzen/
+git clone https://github.com/whosonfirst/py-mapzen-whosonfirst-pip-utils.git
+git checkout dphiffer/boundary-issues
+sudo python setup.py install
+```
+
