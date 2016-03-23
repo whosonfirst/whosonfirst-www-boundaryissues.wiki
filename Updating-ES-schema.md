@@ -5,5 +5,5 @@ cd /usr/local/mapzen/es-whosonfirst-schema/
 git pull
 ./bin/reload-schema.sh boundaryissues
 cd /usr/local/mapzen/whosonfirst-www-boundaryissues/
-./ubuntu/setup-elasticsearch-index.sh
+sudo -u www-data ./ubuntu/setup-elasticsearch-index.sh
 ```
