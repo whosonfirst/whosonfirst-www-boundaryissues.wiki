@@ -63,3 +63,9 @@ git checkout dphiffer/boundary-issues
 sudo python setup.py install
 ```
 
+Now gearmand!
+
+```
+sudo apt-get install -y gearman-job-server php5-gearman
+```
+```
