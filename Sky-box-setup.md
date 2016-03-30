@@ -92,8 +92,10 @@ sudo supervisorctl reload
 
 ### Elasticsearch reindexing
 
-There's a new requirement for this: [jq](https://stedolan.github.io/jq/)
+Requirement: [stream2es](https://github.com/elastic/stream2es)
 
 ```
-sudo apt-get install jq
+curl -O https://download.elasticsearch.org/stream2es/stream2es
+chmod +x stream2es
+sudo mv stream2es /usr/local/bin/
 ```
