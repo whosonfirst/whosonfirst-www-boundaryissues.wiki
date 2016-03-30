@@ -89,3 +89,11 @@ Instruct supervisord to reload its configuration:
 ```
 sudo supervisorctl reload
 ```
+
+### Elasticsearch reindexing
+
+There's a new requirement for this: [jq](https://stedolan.github.io/jq/)
+
+```
+sudo apt-get install jq
+```
