@@ -81,6 +81,7 @@ Add the following config:
 ```
 [program:boundaryissues_gearman_worker]
 command=/usr/bin/php -f /usr/local/mapzen/whosonfirst-www-boundaryissues/bin/gearman_worker.php
+user=www-data
 ```
 
 Instruct supervisord to reload its configuration:
