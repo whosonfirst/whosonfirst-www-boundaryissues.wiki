@@ -63,13 +63,13 @@ git checkout dphiffer/boundary-issues
 sudo python setup.py install
 ```
 
-Now gearmand!
+### Gearman
 
 ```
 sudo apt-get install -y gearman-job-server php5-gearman
 ```
 
-Now supervisord!
+### Supervisor
 
 ```
 sudo apt-get install -y supervisor
