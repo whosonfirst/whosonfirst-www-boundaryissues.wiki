@@ -83,8 +83,8 @@ Add the following config:
 command=/usr/bin/php -f /usr/local/mapzen/whosonfirst-www-boundaryissues/bin/gearman_worker.php
 ```
 
-Restarted supervisord:
+Instruct supervisord to reload its configuration:
 
 ```
-sudo supervisorctl restart all
+sudo supervisorctl reload
 ```
