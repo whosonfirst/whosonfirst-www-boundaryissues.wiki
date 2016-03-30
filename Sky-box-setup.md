@@ -68,4 +68,18 @@ Now gearmand!
 ```
 sudo apt-get install -y gearman-job-server php5-gearman
 ```
+
+Now supervisord!
+
+```
+sudo apt-get install -y supervisor
+sudo emacs /etc/supervisor/supervisord.conf
+```
+
+Add the following config:
+
+```
+[program:boundaryissues_gearman_worker]
+command=/usr/bin/php -f /usr/local/mapzen/whosonfirst-www-boundaryissues/bin/gearman_worker.php
+numprocs=2
 ```
