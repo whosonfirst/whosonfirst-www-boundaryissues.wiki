@@ -90,6 +90,13 @@ Instruct supervisord to reload its configuration:
 sudo supervisorctl reload
 ```
 
+Set up the logfile.
+
+```
+sudo touch /var/log/boundaryissues_gearman.log
+sudo chown www-data:www-data /var/log/boundaryissues_gearman.log
+```
+
 ### Elasticsearch reindexing
 
 Requirement: [stream2es](https://github.com/elastic/stream2es)
