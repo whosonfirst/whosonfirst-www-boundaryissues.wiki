@@ -1,1 +1,1 @@
-(This page got moved to main repo.)
+This now lives [in the main repo](https://github.com/whosonfirst/whosonfirst-www-boundaryissues/tree/master/docs).
